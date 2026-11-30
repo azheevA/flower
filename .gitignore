@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+*.log
+.env*
+!.env.example
+.DS_Store
+.vercel/
+
+*.tsbuildinfo
+
+# Test artifacts
+playwright-report/
+test-results/
+blob-report/
