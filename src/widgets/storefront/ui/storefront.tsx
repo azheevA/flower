@@ -1167,7 +1167,7 @@ export default function Storefront() {
           </div>
           <div className="store-footer__column store-footer__address">
             <b>НАША МАСТЕРСКАЯ</b>
-            <span>Ул. Набережная 12а</span>
+            <span>Ул. Набережная X</span>
             <span>Москва · Россия</span>
             <a href="#delivery">Условия доставки ↗</a>
           </div>
